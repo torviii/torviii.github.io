@@ -1,0 +1,100 @@
+---
+layout: default
+title:
+description: Senior Quality Engineer connecting test automation, product thinking, engineering leadership, and AI-assisted delivery.
+---
+<section class="hero shell">
+  <div class="hero-copy">
+    <p class="eyebrow">Quality engineering · Valencia, Spain</p>
+    <h1>I help teams turn quality from a final checkpoint into an engineering capability.</h1>
+    <p class="hero-lede">I am Vitor Binsfeld, a Senior Quality Engineer with 19 years of experience across test strategy, automation, product delivery, and team leadership. I build practical quality systems while expanding my work into software engineering and AI-assisted delivery.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{ '/about/' | relative_url }}">Explore my experience</a>
+      <a class="button button-secondary" href="{{ '/writing/' | relative_url }}">Read my field notes</a>
+    </div>
+  </div>
+  <aside class="hero-aside" aria-label="Current focus">
+    <p class="aside-label">Current focus</p>
+    <ul>
+      <li>JavaScript and Playwright</li>
+      <li>AI-assisted software delivery</li>
+      <li>Quality strategy at product level</li>
+    </ul>
+  </aside>
+</section>
+
+<section class="section shell">
+  <div class="section-heading">
+    <p class="eyebrow">What I bring</p>
+    <h2>Depth in quality. Range beyond testing.</h2>
+  </div>
+  <div class="capability-grid">
+    <article class="capability-card">
+      <span>01</span>
+      <h3>Automation that teams can sustain</h3>
+      <p>From Selenium and Cypress to building Playwright foundations from scratch, I focus on useful coverage, maintainability, and feedback speed—not automation for its own sake.</p>
+    </article>
+    <article class="capability-card">
+      <span>02</span>
+      <h3>Quality as a product discipline</h3>
+      <p>I connect risks, acceptance criteria, discovery, delivery, and production feedback so quality decisions happen before the testing phase.</p>
+    </article>
+    <article class="capability-card">
+      <span>03</span>
+      <h3>Leadership through systems</h3>
+      <p>I have led QA initiatives, supported hiring and onboarding, coordinated cross-functional teams, and helped create quality cultures that do not depend on a single specialist.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section shell journey">
+  <div class="section-heading">
+    <p class="eyebrow">Selected journey</p>
+    <h2>A career shaped by each generation of software quality.</h2>
+  </div>
+  <div class="timeline">
+    <article>
+      <p class="timeline-date">2025—Now</p>
+      <div><h3>Quality, product, and AI-assisted delivery</h3><p>Leading quality delivery while acting as Product Owner for an AI-powered SDLC platform, aligning roadmap, requirements, validation, and feedback across engineering disciplines.</p></div>
+    </article>
+    <article>
+      <p class="timeline-date">2022—2025</p>
+      <div><h3>Modern automation foundations</h3><p>Introduced Playwright automation from scratch and developed quality reporting to improve defect detection, prevention, and collaboration with product and engineering.</p></div>
+    </article>
+    <article>
+      <p class="timeline-date">2014—2022</p>
+      <div><h3>Strategy, leadership, and scalable automation</h3><p>Led and implemented quality initiatives across fintech, HR, real estate, web, mobile, and immersive experiences using Selenium, Cypress, API testing, CI/CD, and BDD.</p></div>
+    </article>
+    <article>
+      <p class="timeline-date">2007—2013</p>
+      <div><h3>Foundations in complex business systems</h3><p>Built a foundation in manual and automated testing for banking, retirement, leasing, and enterprise software—where risk analysis and domain understanding mattered as much as tools.</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="section shell writing-preview">
+  <div class="section-heading split-heading">
+    <div><p class="eyebrow">Writing</p><h2>Notes from the work.</h2></div>
+    <a href="{{ '/writing/' | relative_url }}">View all writing →</a>
+  </div>
+  {% assign posts = site.posts | slice: 0, 3 %}
+  <div class="post-list">
+    {% if posts.size > 0 %}
+      {% for post in posts %}
+        <a class="post-row" href="{{ post.url | relative_url }}">
+          <div><p>{{ post.date | date: "%b %Y" }}</p><h3>{{ post.title }}</h3></div>
+          <span aria-hidden="true">↗</span>
+        </a>
+      {% endfor %}
+    {% else %}
+      <div class="empty-writing"><p>First field note in development</p><h3>Test Automation Is an Organizational Decision</h3></div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="cta">
+  <div class="shell cta-inner">
+    <div><p class="eyebrow">Let’s connect</p><h2>Interested in building quality into the way software is designed and delivered?</h2></div>
+    <a class="button button-light" href="{{ site.author.linkedin }}">Connect on LinkedIn</a>
+  </div>
+</section>

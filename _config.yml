@@ -1,0 +1,22 @@
+title: Vitor Binsfeld
+description: Quality Engineer focused on test automation, engineering leadership, and AI-assisted software delivery.
+url: "https://torviii.github.io"
+baseurl: ""
+lang: en
+timezone: Europe/Madrid
+
+author:
+  name: Vitor Binsfeld
+  location: Valencia, Spain
+  linkedin: https://www.linkedin.com/in/vitor-binsfeld/
+  github: https://github.com/torviii
+
+permalink: /writing/:title/
+markdown: kramdown
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+

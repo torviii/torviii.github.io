@@ -1,0 +1,30 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+description: Field notes on quality engineering, test automation, product strategy, and AI-assisted software delivery.
+---
+<section class="page-hero shell narrow">
+  <p class="eyebrow">Writing</p>
+  <h1>Field notes on quality, automation, product, and AI.</h1>
+  <p class="hero-lede">Practical lessons from software delivery—written to clarify decisions, not to promote a perfect process.</p>
+</section>
+
+<section class="shell section writing-index">
+  {% if site.posts.size > 0 %}
+    {% for post in site.posts %}
+      <a class="post-card" href="{{ post.url | relative_url }}">
+        <p>{{ post.date | date: "%B %-d, %Y" }}</p>
+        <h2>{{ post.title }}</h2>
+        <span>{{ post.description }}</span>
+        <strong>Read the note →</strong>
+      </a>
+    {% endfor %}
+  {% else %}
+    <div class="post-card post-card-empty">
+      <p>In development</p>
+      <h2>Test Automation Is an Organizational Decision</h2>
+      <span>The first field note will examine why automation capacity is an organizational decision—not spare-time QA work.</span>
+    </div>
+  {% endif %}
+</section>
